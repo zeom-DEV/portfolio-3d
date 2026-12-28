@@ -203,6 +203,25 @@ h1{font-size:1.85rem}
 .cta{flex:1;padding:.8rem .6rem;font-size:.92rem;white-space:nowrap}
 }
 @media(prefers-reduced-motion:reduce){body,.hero,#review,.panneau,.toast{transition:none}html{scroll-behavior:auto}}
+
+/* Correctif mobile Mo 2026-12-28 : produit dégagé, choix entièrement visibles */
+@media(max-width:760px){
+.hero canvas{transform:scale(.78) translateY(-7%);transform-origin:50% 42%}
+.infos{top:5.4rem!important;left:1rem!important;right:1rem;max-width:none!important}
+.infos h1{font-size:1.65rem!important;margin:.2rem 0!important}
+.infos .compteur{font-size:.68rem}
+.infos .dispo,.infos .stock{font-size:.7rem;padding:.28rem .65rem;margin-top:.35rem}
+.bas{margin-top:64svh!important;padding-left:.8rem!important;padding-right:.8rem!important}
+.consigne{font-size:.58rem!important;padding:.35rem .7rem!important;max-width:92vw}
+.variantes,.formules,.tailles,.contenances,.puissances,.choix,.rangee{display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:.45rem!important;overflow:visible!important;max-width:100%!important;width:100%}
+.variantes>* ,.formules>* ,.tailles>* ,.contenances>* ,.puissances>* ,.choix>* ,.rangee>*{min-width:0!important;width:100%;white-space:normal!important;text-align:center;justify-content:center;padding:.5rem .4rem!important;font-size:.76rem!important;line-height:1.25}
+.outils,.actions,.controles{gap:.4rem!important}
+.outil,.actions button,.controles button{font-size:.72rem!important;padding:.42rem .75rem!important}
+}
+@media(max-width:760px) and (max-height:760px){.bas{margin-top:60svh!important}.infos{top:4.8rem!important}}
+
+/* Identité propre Mo 2026-12-28 */
+body{font-family:'Arial Black',system-ui,sans-serif!important;background:#0d0a1f!important;color:#eef2ff!important}.hero{background:radial-gradient(90% 70% at 50% 35%,#2a1b5e,#0d0a1f)!important}.mot-geant{font-family:'Arial Black',sans-serif!important;-webkit-text-stroke-color:rgba(80,220,255,.45)!important}h1,.marque{text-transform:uppercase;font-family:'Arial Black',sans-serif!important}.variante,.cta,.panier{border-radius:18px!important}
 </style>
 </head>
 <body>
