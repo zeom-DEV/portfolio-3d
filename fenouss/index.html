@@ -262,6 +262,59 @@ dl.specs-liste dd{margin:0;text-align:right;font-weight:600}
 
 /* Identité propre Mo 2026-12-28 */
 body{font-family:Georgia,serif!important;background:#fbf3e4!important;color:#3b2415!important}.hero{background:radial-gradient(90% 70% at 50% 35%,#fff8ea,#f3dfc2)!important}.mot-geant{-webkit-text-stroke-color:rgba(176,102,42,.35)!important}h1{font-style:italic}.variante,.cta,.panier{border-radius:999px!important}
+
+/* ===== REFONTE MOBILE V3 — zone produit propre, aucun overlay ===== */
+@media(max-width:760px){
+ .hero{display:flex!important;flex-direction:column!important;height:auto!important;min-height:0!important;overflow:visible!important;padding:0 0 1.2rem!important}
+ .mot-geant,.halo,.ombre{display:none!important}
+ .hero>header{position:static!important;order:1;inset:auto!important;transform:none!important;width:auto!important;margin:0!important;padding:.7rem 1rem!important;display:flex!important;align-items:center!important;justify-content:space-between!important;gap:.7rem}
+ .hero>header nav{display:none!important}
+ .hero>canvas{position:relative!important;inset:auto!important;order:2;flex:none!important;width:calc(100% - 2rem)!important;height:46svh!important;min-height:340px!important;max-height:500px!important;margin:.4rem 1rem 0!important;display:block!important}
+ .repli{position:static!important;order:2;transform:none!important}
+ .infos{position:static!important;order:3;inset:auto!important;transform:none!important;width:auto!important;max-width:none!important;margin:0!important;padding:1rem 1.1rem .4rem!important;text-align:left}
+ .indicateurs,.marchand,.controles{position:static!important;order:4;inset:auto!important;transform:none!important;width:auto!important;max-width:none!important;margin:.6rem 1rem 0!important}
+ .bas{position:static!important;order:5;inset:auto!important;transform:none!important;width:auto!important;max-width:none!important;margin:.6rem 1rem 0!important;padding:0!important;display:block!important}
+ .infos h1{font-size:1.9rem!important;line-height:1.08!important;margin:.25rem 0 .45rem!important}
+ .infos p{font-size:.92rem!important;line-height:1.5!important;margin:.3rem 0!important}
+ .compteur{font-size:.72rem!important;letter-spacing:.14em!important}
+ .marque{font-size:1.05rem!important;line-height:1.15!important}
+ .marque small{display:block!important;font-size:.62rem!important;letter-spacing:.12em!important;text-transform:uppercase;opacity:.75;margin-top:.15rem}
+ .panier{position:static!important;flex:none!important;padding:.55rem .9rem!important;font-size:.85rem!important;min-height:44px}
+ .variantes,.formules,.tailles,.contenances,.puissances,.choix .variantes{display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:.55rem!important;width:100%!important;margin:.5rem 0!important}
+ .tailles,.contenances,.puissances{grid-template-columns:repeat(3,minmax(0,1fr))!important}
+ .variantes>*,.formules>*,.tailles>*,.contenances>*,.puissances>*{width:100%!important;min-width:0!important;min-height:48px!important;white-space:normal!important;text-align:center!important;justify-content:center!important;padding:.55rem .4rem!important;font-size:.8rem!important;line-height:1.25!important}
+ .consigne{position:static!important;text-align:center!important;font-size:.74rem!important;padding:.55rem .4rem!important;opacity:.8}
+ .achat,.commerce{position:static!important;width:auto!important;margin-top:.7rem!important}
+ .cta{min-height:52px!important;width:100%!important;font-size:1rem!important}
+ .details-btn{margin-top:.55rem!important;min-height:44px!important}
+ .gauche,.choix,.ligne-bas,.bloc-variantes,.bloc-taille{width:100%!important;max-width:none!important}
+ .confiance{font-size:.78rem!important;line-height:1.6!important}
+}
+
+@media(max-width:760px){
+ body{background:#f7ead6!important;color:#3b2415!important;font-family:Georgia,'Times New Roman',serif!important}
+ .hero{background:radial-gradient(90% 55% at 50% 30%,#fff8ea,#f0dcba)!important}
+ .hero>header{flex-direction:column!important;text-align:center!important;padding-top:1rem!important}
+ .marque{font-size:1.5rem!important;letter-spacing:.32em!important;color:#7a3b16!important}
+ .panier{background:transparent!important;color:#7a3b16!important;border:1.5px solid #c47b3a!important;border-radius:999px!important}
+ .hero>canvas{height:52svh!important;width:calc(100% - 3.4rem)!important;margin:.5rem auto 0!important;background:radial-gradient(80% 70% at 50% 35%,#fff3d9,#e8c99a);border:2px solid #c47b3a;border-radius:999px 999px 26px 26px}
+ .infos{text-align:center!important}
+ .infos h1{font-style:italic;font-weight:400;color:#7a3b16!important;font-size:2.2rem!important}
+ .infos p{font-style:italic}
+ .bas{text-align:center}
+ .variantes>*{border-radius:999px!important;border:1.5px solid #c47b3a!important;background:#fff8ea!important;color:#5b2d10!important;font-family:Georgia,serif!important}
+ .achat{background:#7a3b16;color:#fff3d9;border-radius:26px;padding:1.1rem!important}
+ .cta{background:#e8a04c!important;color:#3b1c05!important;border:0!important;border-radius:999px!important;font-family:Georgia,serif!important}
+}
+
+
+@media(max-width:760px){
+ .infos p,.infos .compteur,.details-btn,.marque small{color:inherit!important;opacity:.82}
+ .choix{display:block!important}
+ .libelle{display:block!important;margin:.7rem 0 .2rem!important;font-size:.74rem!important;letter-spacing:.12em;text-transform:uppercase}
+}
+@media(max-width:760px){.hero>canvas{height:45svh!important}}
+@media(max-width:760px){.hero>canvas{width:calc(100% - 2rem)!important}}
 </style>
 </head>
 <body>
