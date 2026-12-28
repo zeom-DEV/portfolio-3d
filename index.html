@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Portfolio 3D — Services, Produits, Industrie, E-commerce</title>
+<meta name="description" content="Boutiques et démonstrations 3D interactives construites par le code, sans aucune image générée. 360 degrés, variantes or, panier complet.">
+<style>
+*{box-sizing:border-box}body{margin:0;font-family:Georgia,'Times New Roman',serif;background:#14110c;color:#f5efe2}
+header{padding:56px 6vw 28px;border-bottom:1px solid #d4af3755}
+.kicker{letter-spacing:.35em;font-size:12px;color:#d4af37;text-transform:uppercase;font-family:Arial,sans-serif}
+h1{font-size:clamp(38px,7vw,84px);margin:14px 0 10px;line-height:1.02}
+h1 em{color:#d4af37;font-style:normal}
+.sub{font-size:clamp(16px,2.4vw,21px);max-width:760px;color:#e8dfca;line-height:1.5}
+.filters{display:flex;flex-wrap:wrap;gap:10px;padding:24px 6vw 8px;font-family:Arial,sans-serif}
+.filters button{background:transparent;color:#f5efe2;border:1px solid #d4af3788;border-radius:999px;padding:10px 18px;font-size:15px;cursor:pointer}
+.filters button[aria-pressed="true"]{background:#d4af37;color:#14110c;font-weight:bold}
+section{padding:26px 6vw}
+h2{font-size:clamp(26px,4vw,40px);margin:8px 0 4px}
+.domain-note{color:#cfc3a5;margin:0 0 18px;font-size:17px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px}
+.card{display:block;text-decoration:none;color:inherit;border:1px solid #d4af3744;border-radius:18px;overflow:hidden;background:#1d1912;transition:transform .2s,border-color .2s}
+.card:hover{transform:translateY(-4px);border-color:#d4af37}
+.visual{height:170px;display:flex;align-items:center;justify-content:center;font-size:64px;position:relative;overflow:hidden}
+.visual::after{content:attr(data-word);position:absolute;font-size:44px;letter-spacing:.12em;color:transparent;-webkit-text-stroke:1px #d4af3766;font-weight:bold}
+.v1{background:radial-gradient(circle at 50% 35%,#3a2f18,#171512)}
+.v2{background:radial-gradient(circle at 50% 35%,#1e4d3b,#101a15)}
+.v3{background:radial-gradient(circle at 50% 35%,#5e1f2a,#1a0f12)}
+.v4{background:radial-gradient(circle at 50% 35%,#27405e,#0e141d)}
+.v5{background:radial-gradient(circle at 50% 35%,#4a3a5e,#16101d)}
+.body{padding:18px}
+.tag{font-family:Arial,sans-serif;font-size:11px;letter-spacing:.25em;text-transform:uppercase;color:#d4af37}
+.card h3{margin:8px 0 6px;font-size:25px}
+.card p{margin:0;color:#ddd2b8;line-height:1.45;font-size:16px}
+.meta{margin-top:14px;font-family:Arial,sans-serif;font-size:13px;color:#bdb096}
+.cta{margin-top:14px;display:inline-block;background:#d4af37;color:#14110c;font-family:Arial,sans-serif;font-weight:bold;padding:10px 16px;border-radius:999px}
+footer{padding:30px 6vw 50px;border-top:1px solid #d4af3755;color:#cfc3a5;line-height:1.6}
+.hidden{display:none}
+@media(max-width:480px){header{padding-top:36px}.visual{height:140px}}
+</style></head><body>
+<header>
+<div class="kicker">Portfolio 3D · Par le code · Zéro image générée</div>
+<h1>Des produits qui tournent <em>dans tous les sens.</em></h1>
+<p class="sub">Huit démonstrations interactives construites en géométrie paramétrique : 360 degrés libre, variantes or brillant, ajouter au panier, prix barrés, livraison, retours, garantie et paiement à la livraison. Marques et chiffres fictifs, étiquetés démonstration.</p>
+</header>
+<nav class="filters" aria-label="Filtrer par domaine">
+<button aria-pressed="true" data-filter="tous">Tous</button>
+<button aria-pressed="false" data-filter="services">Services</button>
+<button aria-pressed="false" data-filter="produits">Produits</button>
+<button aria-pressed="false" data-filter="industrie">Industrie</button>
+<button aria-pressed="false" data-filter="ecommerce">E-commerce &amp; Technologies</button>
+</nav>
+
+<section data-domain="services"><h2>Services</h2><p class="domain-note">Relation client, SAV, avis et relances, démontrés en objet 3D.</p>
+<div class="grid">
+<a class="card" href="services/"><div class="visual v2" data-word="RELIA">🎧</div><div class="body"><span class="tag">Services · Relation client</span><h3>RELIA — Console SAV 3D</h3><p>Pupitre de suivi dossiers, avis et relances devis qui se déploie au toucher.</p><div class="meta">360° · formules · récapitulatif avec total</div><span class="cta">Ouvrir la démo</span></div></a>
+</div></section>
+
+<section data-domain="produits"><h2>Produits</h2><p class="domain-note">Boutiques produit complètes, du héros 3D au panier.</p>
+<div class="grid">
+<a class="card" href="fenouss/"><div class="visual v1" data-word="FENOUSS">💡</div><div class="body"><span class="tag">Produits · Luminaire</span><h3>FENOUSS — Lampe Sousse</h3><p>Abat-jour plissé qui se soulève, palettes or, panier complet.</p><div class="meta">249 DT · barré 329 DT · paiement à la livraison</div><span class="cta">Ouvrir la démo</span></div></a>
+<a class="card" href="montre/"><div class="visual v4" data-word="ORÉANE">⌚</div><div class="body"><span class="tag">Produits · Horlogerie</span><h3>ORÉANE — Rive 40</h3><p>113 pièces paramétriques, bracelet articulé, fond vissé au dos.</p><div class="meta">Tailles 38/40/42 · or brillant · stock</div><span class="cta">Ouvrir la démo</span></div></a>
+<a class="card" href="parfum/"><div class="visual v3" data-word="VELMARA">✦</div><div class="body"><span class="tag">Produits · Parfum</span><h3>VELMARA — Flacon cannelé</h3><p>Liquide visible à travers le verre, bouchon qui se soulève.</p><div class="meta">30/50/100 ml · notes · avis</div><span class="cta">Ouvrir la démo</span></div></a>
+<a class="card" href="casque/"><div class="visual v5" data-word="ORÉON">🎧</div><div class="body"><span class="tag">Produits · Audio</span><h3>ORÉON — Casque OR–01</h3><p>Oreillettes qui s'écartent sur charnières or, grilles détaillées.</p><div class="meta">399 DT · barré 549 DT · garantie 2 ans</div><span class="cta">Ouvrir la démo</span></div></a>
+<a class="card" href="cafetiere/"><div class="visual v1" data-word="BRUME">☕</div><div class="body"><span class="tag">Produits · Cuisine</span><h3>BRUME — Cafetière moka</h3><p>Corps facetté, couvercle articulé, soupape laiton.</p><div class="meta">219 DT · 6 tasses · livraison offerte dès 250 DT</div><span class="cta">Ouvrir la démo</span></div></a>
+</div></section>
+
+<section data-domain="industrie"><h2>Industrie</h2><p class="domain-note">Équipement industriel démontrable sous tous les angles.</p>
+<div class="grid">
+<a class="card" href="industrie/"><div class="visual v4" data-word="VOLUTE">⚙</div><div class="body"><span class="tag">Industrie · Turbine</span><h3>VOLUTE — Turbine VT-450</h3><p>Carter qui s'ouvre, roue à aubes qui tourne, manomètre, moteur.</p><div class="meta">3 puissances · devis · caractéristiques</div><span class="cta">Ouvrir la démo</span></div></a>
+</div></section>
+
+<section data-domain="ecommerce"><h2>E-commerce &amp; Technologies</h2><p class="domain-note">La technologie marchande elle-même, en 3D par le code.</p>
+<div class="grid">
+<a class="card" href="ecommerce/"><div class="visual v2" data-word="SÉZAME">▦</div><div class="body"><span class="tag">E-commerce · Paiement</span><h3>SÉZAME — Terminal connecté</h3><p>Ticket qui sort, écran qui pivote, carte à puce, tiroir-caisse.</p><div class="meta">3 formules · stock · paiement à la livraison</div><span class="cta">Ouvrir la démo</span></div></a>
+</div></section>
+
+<footer>Chaque démonstration est un fichier autonome sans image générée ni importée : géométrie écrite en code, rendu WebGL dans le navigateur. Marques, prix, stocks et avis fictifs de démonstration, aucun paiement réel.</footer>
+<script>
+document.querySelectorAll('.filters button').forEach(function(b){
+ b.addEventListener('click',function(){
+  document.querySelectorAll('.filters button').forEach(function(x){x.setAttribute('aria-pressed','false')});
+  b.setAttribute('aria-pressed','true');
+  var f=b.dataset.filter;
+  document.querySelectorAll('section[data-domain]').forEach(function(s){
+   s.classList.toggle('hidden', f!=='tous' && s.dataset.domain!==f);
+  });
+ });
+});
+</script></body></html>
